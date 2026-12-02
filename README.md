@@ -45,7 +45,7 @@ Bilgisayarda tek bir Divit kalır: kurulum dosyası Microsoft Store sürümünü
 Hesap, reklam ya da izleme yoktur. Arayüz Türkçedir. UYAP, T.C. Adalet Bakanlığı'nın sistemidir; Divit
 Bakanlıkla ya da UYAP ile bağlantılı değildir.
 
-Divit, açık kaynaklı bileşenleri (Qt / PySide6, Tesseract OCR, pikepdf, Pillow ve diğerleri) değiştirmeden
+Divit, açık kaynaklı bileşenleri (Qt / PySide6, OpenCV, ONNX Runtime, pikepdf, Pillow ve diğerleri) değiştirmeden
 içerir. Lisansları: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
 ---
