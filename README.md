@@ -19,7 +19,7 @@ Bu depo Divit'in herkese açık sayfalarını ve Windows sürümlerini barındı
 | **Windows, kurulum dosyası** | [Divit_Setup.exe](https://github.com/whosaidreal/divit/releases/latest/download/Divit_Setup.exe): yönetici izni istemez, Başlat menüsüne ekler |
 | **Windows, taşınabilir** | [Divit_Portable.exe](https://github.com/whosaidreal/divit/releases/latest/download/Divit_Portable.exe): kurulmadan, tek dosya olarak çalışır |
 | **Windows, Microsoft Store** | [Microsoft Store'da aç](https://apps.microsoft.com/detail/9PJ38NG1TQ1H): kendiliğinden güncellenir, uyarı göstermez |
-| **iPhone, App Store** | çok yakında |
+| **iPhone, App Store** | [App Store'da aç](https://apps.apple.com/tr/app/divit/id6837451262): ücretsiz, kendiliğinden güncellenir |
 
 Windows 10 ve 11, 64 bit; iPhone'da iOS 16.4 ve üzeri. Buradaki dosyalar kod imzalı değil: Windows "Windows
 bilgisayarınızı korudu" derse **Ek bilgi › Yine de çalıştır**. Her sürümün SHA-256 özeti [sürüm notunda](https://github.com/whosaidreal/divit/releases) yazar.
@@ -42,7 +42,7 @@ Bilgisayarda tek bir Divit kalır: kurulum dosyası Microsoft Store sürümünü
   <img src="img/iphone-donustur.webp" width="270" alt="Her Şeyi Dönüştür">
 </p>
 
-Hesap, reklam ya da izleme yoktur. Arayüz Türkçedir. UYAP, T.C. Adalet Bakanlığı'nın sistemidir; Divit
+Hesap, reklam ya da izleme yoktur. Arayüz Türkçe, İngilizce ve Almancadır. UYAP, T.C. Adalet Bakanlığı'nın sistemidir; Divit
 Bakanlıkla ya da UYAP ile bağlantılı değildir.
 
 Divit, açık kaynaklı bileşenleri (Qt / PySide6, OpenCV, ONNX Runtime, pikepdf, Pillow ve diğerleri) değiştirmeden
@@ -53,7 +53,7 @@ içerir. Lisansları: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 **English.** This repository hosts the public pages and the Windows releases of Divit; the source code is
 not here. Divit is a free PDF, OCR, UYAP (UDF), Word, Excel and audio toolkit for Windows and iPhone: it makes
 scanned documents searchable, converts between document formats while keeping the layout, and transcribes recordings
-with speaker separation. Everything runs on your own device. The interface is in Turkish.
+with speaker separation. Everything runs on your own device. The interface is in English, Turkish and German.
 [Download](https://whosaidreal.github.io/divit/indir.html) ·
 [Support](https://whosaidreal.github.io/divit/destek.html#en) ·
 [Privacy](https://whosaidreal.github.io/divit/gizlilik.html#en).
