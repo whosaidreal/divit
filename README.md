@@ -19,6 +19,7 @@ Bu depo Divit'in herkese açık sayfalarını ve Windows sürümlerini barındı
 | **Windows, kurulum dosyası** | [Divit_Setup.exe](https://github.com/whosaidreal/divit/releases/latest/download/Divit_Setup.exe): yönetici izni istemez, Başlat menüsüne ekler |
 | **Windows, taşınabilir** | [Divit_Portable.exe](https://github.com/whosaidreal/divit/releases/latest/download/Divit_Portable.exe): kurulmadan, tek dosya olarak çalışır |
 | **Windows, Microsoft Store** | [Microsoft Store'da aç](https://apps.microsoft.com/detail/9PJ38NG1TQ1H): kendiliğinden güncellenir, uyarı göstermez |
+| **Tarayıcı** | [Hemen aç](https://whosaidreal.github.io/divit/web/): kurulum yok; dosyalarınız cihazınızdan çıkmaz. Ses, video, UDF düzenleme ve imzalama yalnız programda |
 | **iPhone, App Store** | [App Store'da aç](https://apps.apple.com/tr/app/divit/id6837451262): ücretsiz, kendiliğinden güncellenir |
 
 Windows 10 ve 11, 64 bit; iPhone'da iOS 16.4 ve üzeri. Buradaki dosyalar kod imzalı değil: Windows "Windows
