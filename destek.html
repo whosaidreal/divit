@@ -62,8 +62,8 @@
   <details>
     <summary>İnternet gerekiyor mu?</summary>
     <p>Hayır. Yalnız isteğe bağlı paketler ilk kullanımda bir kez indirilir: iPhone'da "Sesi Metne Çevir"in modelleri
-      (yaklaşık 600 MB); Windows'ta "Sesi Metne Çevir" ve "Ses ve Video" paketi (yaklaşık 1,2 GB) ve "Fotoğrafları
-      düzelt" paketi (yaklaşık 78 MB). Sonra onlar da internetsiz çalışır.</p>
+      (yaklaşık 600 MB); Windows'ta "Sesi Metne Çevir" ve "Ses ve Video" paketi (yaklaşık 1,2 GB) ve iPhone
+      fotoğrafları (HEIC) için küçük bir okuyucu (yaklaşık 7 MB). Sonra onlar da internetsiz çalışır.</p>
   </details>
   <details>
     <summary>Çıktılar nereye kaydediliyor?</summary>
@@ -72,7 +72,7 @@
   </details>
   <details>
     <summary>OCR hangi dilleri tanıyor?</summary>
-    <p>Türkçe ve İngilizce. "Belge dili" Otomatik'te kalırsa program dili kendisi seçer.</p>
+    <p>Türkçe ve İngilizce. İkisi birlikte tanınır; dil seçmeniz gerekmez.</p>
   </details>
   <details>
     <summary>Sesi Metne Çevir nasıl çalışır?</summary>
@@ -82,9 +82,21 @@
   </details>
   <details>
     <summary>iPhone sürümünde neler var?</summary>
-    <p>Sıkıştırma, dönüştürme, OCR, sesi metne çevirme, ses ve video sıkıştırma, birleştirme, bölme, şifre kaldırma ve PDF
-      bilgi. PDF'ten Word'e ve
-      UDF'e çevirme, Excel ve fotoğraf düzeltme şimdilik yalnız Windows'ta; sonraki sürümlerde iPhone'a da gelecek.</p>
+    <p>Dönüştürme, OCR, sesi metne çevirme, ses ve video sıkıştırma, birleştirme, bölme, şifre kaldırma ve Dosya İncele.
+      Fotoğraf düzeltme ile UDF düzenleme ve imzalama şimdilik yalnız Windows'ta; fotoğraf düzeltme ve UDF imzalama sonraki
+      sürümde iPhone'a da gelecek.</p>
+  </details>
+  <details>
+    <summary>UDF belgesini nasıl imzalarım?</summary>
+    <p>E-imza kartınız ve kart okuyucunuz gerekir. Okuyucuyu Windows bilgisayarınıza takın, "UDF Düzenle ve İmzala"
+      sayfasında belgeyi açıp PIN'inizi girin. PIN yalnız kartınıza gider, saklanmaz; asıl dosyanıza dokunulmaz, imzalı
+      belge ayrı kaydedilir.</p>
+  </details>
+  <details>
+    <summary>Sağ tık menüsü nerede?</summary>
+    <p>Dosya Gezgini'nde bir ya da birden çok dosyaya sağ tıklayın, <b>Divit</b> satırından biçimi seçin. Windows 11'de
+      kurulum dosyasıyla yüklenen Divit'in satırı <b>Daha fazla seçenek göster</b>'in altındadır. Taşınabilir sürümde bu
+      menü yoktur.</p>
   </details>
   <details>
     <summary>Nasıl güncellerim?</summary>
@@ -114,7 +126,11 @@
         no administrator rights are needed. If Windows says "Windows protected your PC", choose More info › Run anyway:
         the files are not signed yet.</li>
       <li><b>Internet:</b> not needed. Only the optional packs are downloaded once, on first use (speech to text: about
-        600 MB on iPhone, about 1.2 GB on Windows).</li>
+        600 MB on iPhone, about 1.2 GB on Windows; a small reader for iPhone HEIC photos: about 7 MB on Windows).</li>
+      <li><b>Signing UDF documents (Windows):</b> you need your e-signature card and a card reader. The PIN goes only to
+        your card and is not stored.</li>
+      <li><b>Right-click menu:</b> right-click files in File Explorer and choose a format under Divit. On Windows 11 the
+        installer version is under "Show more options"; the portable version has no menu.</li>
       <li><b>Where results are saved:</b> on iPhone in the Files app under "On My iPhone › Divit"; on Windows
         where you choose, or next to the first file. Your original files are never changed.</li>
       <li><b>UYAP:</b> the app reads and writes the UYAP Document Editor's file format (.udf). It is not affiliated with

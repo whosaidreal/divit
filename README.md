@@ -30,10 +30,12 @@ Bilgisayarda tek bir Divit kalır: kurulum dosyası Microsoft Store sürümünü
 
 - **Her Şeyi Dönüştür:** PDF, Word, Excel, PowerPoint, EPUB, UYAP (UDF), e-Yazışma Paketi (EYP), görüntü ve metin
   dosyalarını birbirine çevirir; yazı tipleri, tablolar ve sayfa düzeni korunur.
+- **UDF Düzenle ve İmzala (Windows):** UYAP belgelerini UYAP'taki sayfalarıyla açar, düzenler, e-imza kartınızla imzalar.
+- **Sağ tıkla dönüştür (Windows):** Dosya Gezgini'nde dosyaya sağ tıklayıp biçimi seçmeniz yeter.
 - **Aranabilir PDF (OCR):** taranmış belgeleri ve fotoğrafları aranabilir, kopyalanabilir PDF yapar (Türkçe ve İngilizce).
 - **Sesi Metne Çevir:** ses kayıtlarını ve WhatsApp sesli mesajlarını konuşmacıları ayırarak yazıya döker.
 - **Sıkıştır / Optimize Et, Böl, Birleştir, Şifre Kaldır:** kayıpsız; klasörleri topluca işler.
-- **PDF Bilgi ve Font Kontrolü:** tez ve dergi gönderimleri için "bütün yazı tipleri gömülü mü?" denetimi.
+- **Dosya İncele ve Font Kontrolü:** belgelerin içine bakar; tez ve dergi gönderimleri için "bütün yazı tipleri gömülü mü?" denetimi.
 - **Ses ve video sıkıştırma, belge fotoğraflarını düzeltme;** Modern ve Retro görünüm.
 
 <p align="center">
